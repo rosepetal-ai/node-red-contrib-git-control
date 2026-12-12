@@ -112,3 +112,7 @@ Highlights:
 | **SSH keys** | `ssh-keys`, `ssh-key` |
 
 All routes require `git-control.read` or `git-control.write` permissions when Node-RED admin authentication is enabled. Read endpoints work with a bearer token; mutating endpoints same.
+
+## License
+
+Apache-2.0. Copyright 2025 Rosepetal. See [LICENSE](LICENSE).
